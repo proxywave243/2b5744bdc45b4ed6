@@ -1,0 +1,454 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.02,0:00:14.40,Default,,0,0,0,,{\an8}[exclaiming, grunting]
+Dialogue: 0,0:00:15.73,0:00:16.94,Default,,0,0,0,,{\an8}Skadoosh.
+Dialogue: 0,0:00:17.02,0:00:19.02,Default,,0,0,0,,[peaceful music plays]
+Dialogue: 0,0:00:24.32,0:00:25.86,Default,,0,0,0,,[groans, snorts]
+Dialogue: 0,0:00:26.53,0:00:27.57,Default,,0,0,0,,Ow!
+Dialogue: 0,0:00:27.66,0:00:28.91,Default,,0,0,0,,What now, Zhen?
+Dialogue: 0,0:00:28.99,0:00:31.95,Default,,0,0,0,,Cramp! Do you think\Nit's 'cause I'm working too hard?
+Dialogue: 0,0:00:32.04,0:00:35.08,Default,,0,0,0,,It's only midday. Now, finish your scroll.
+Dialogue: 0,0:00:35.17,0:00:39.34,Default,,0,0,0,,[groans] But I'm so tired!\NAnd I'm done with this one.
+Dialogue: 0,0:00:39.42,0:00:41.30,Default,,0,0,0,,Then put it in the library.
+Dialogue: 0,0:00:41.80,0:00:44.18,Default,,0,0,0,,[groans]
+Dialogue: 0,0:00:44.26,0:00:47.05,Default,,0,0,0,,-[grunting]\N-[scoffs]
+Dialogue: 0,0:00:52.52,0:00:55.32,Default,,0,0,0,,-[grunts]\N-[uplifting music plays]
+Dialogue: 0,0:01:07.57,0:01:10.87,Default,,0,0,0,,-[Veruca cackles]\N-Contain yourself, dear Veruca.
+Dialogue: 0,0:01:11.37,0:01:12.75,Default,,0,0,0,,We got the scroll.
+Dialogue: 0,0:01:12.83,0:01:15.25,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:01:18.29,0:01:19.12,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:01:21.21,0:01:26.51,Default,,0,0,0,,[chuckles] Think how fun it'll be to see\Nthese giant rocks fall like dominos!
+Dialogue: 0,0:01:26.59,0:01:29.51,Default,,0,0,0,,-Smashed to little bits, bits, bits!\N-[whirring]
+Dialogue: 0,0:01:29.59,0:01:32.89,Default,,0,0,0,,-[dramatic music plays]\N-[whoops, grunts]
+Dialogue: 0,0:01:32.97,0:01:34.64,Default,,0,0,0,,-[whirring]\N-Po?
+Dialogue: 0,0:01:35.23,0:01:37.65,Default,,0,0,0,,It's the thumb! It's awake! [gasps]
+Dialogue: 0,0:01:37.73,0:01:39.23,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:01:39.81,0:01:40.81,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:01:40.90,0:01:43.90,Default,,0,0,0,,-[dramatic music plays]\N-[reverberating explosion]
+Dialogue: 0,0:01:45.40,0:01:46.94,Default,,0,0,0,,-[wind blows]\N-[gasps]
+Dialogue: 0,0:01:47.86,0:01:50.40,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:01:54.49,0:01:56.20,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:02:02.17,0:02:04.17,Default,,0,0,0,,[fast-paced music plays]
+Dialogue: 0,0:02:05.26,0:02:07.26,Default,,0,0,0,,[panting]
+Dialogue: 0,0:02:09.18,0:02:11.18,Default,,0,0,0,,[distant yelling]
+Dialogue: 0,0:02:11.76,0:02:13.14,Default,,0,0,0,,[exclaims, yelps]
+Dialogue: 0,0:02:13.97,0:02:15.89,Default,,0,0,0,,{\an8}[groans, gasps]
+Dialogue: 0,0:02:16.89,0:02:20.19,Default,,0,0,0,,{\an8}Leave it! There's no time\Nto pick up your miserable junk.
+Dialogue: 0,0:02:20.69,0:02:22.28,Default,,0,0,0,,{\an8}Not junk.
+Dialogue: 0,0:02:22.36,0:02:24.61,Default,,0,0,0,,{\an8}-[groans]\N-[dramatic music plays]
+Dialogue: 0,0:02:25.44,0:02:27.44,Default,,0,0,0,,{\an8}[pulsing]
+Dialogue: 0,0:02:30.45,0:02:33.20,Default,,0,0,0,,{\an8}-[gasping]\N-[hedgehog] The petal! Oh, the petal!
+Dialogue: 0,0:02:33.28,0:02:35.74,Default,,0,0,0,,{\an8}-[cracking, clattering]\N-[hedgehog] It's going to fall!
+Dialogue: 0,0:02:36.70,0:02:39.33,Default,,0,0,0,,-[Po] That thing's coming down!\N-[exclaiming]
+Dialogue: 0,0:02:39.41,0:02:41.33,Default,,0,0,0,,{\an8}[yelling, exclaiming]
+Dialogue: 0,0:02:42.29,0:02:44.42,Default,,0,0,0,,-Hold on!\N-It's gonna fall! It's gonna fall!
+Dialogue: 0,0:02:44.50,0:02:46.67,Default,,0,0,0,,Blade, let's ride!
+Dialogue: 0,0:02:46.75,0:02:47.88,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:02:47.96,0:02:48.88,Default,,0,0,0,,I gotcha, buddy!
+Dialogue: 0,0:02:48.97,0:02:52.31,Default,,0,0,0,,-Ow, ow, ow!\N-Thanks, Dragon Master.
+Dialogue: 0,0:02:52.39,0:02:54.85,Default,,0,0,0,,{\an8}Heads up, people! Whoa.
+Dialogue: 0,0:02:54.93,0:02:56.77,Default,,0,0,0,,{\an8}-[screaming]\N-[grunting]
+Dialogue: 0,0:02:56.85,0:02:58.94,Default,,0,0,0,,{\an8}-[crashing]\N-[grunting]
+Dialogue: 0,0:02:59.77,0:03:01.27,Default,,0,0,0,,Thanks, Dragon Master!
+Dialogue: 0,0:03:02.19,0:03:04.69,Default,,0,0,0,,{\an8}[crashing]
+Dialogue: 0,0:03:04.77,0:03:07.27,Default,,0,0,0,,Don't worry. I got this!
+Dialogue: 0,0:03:07.36,0:03:09.36,Default,,0,0,0,,[panting]
+Dialogue: 0,0:03:09.44,0:03:11.11,Default,,0,0,0,,Ska…
+Dialogue: 0,0:03:12.57,0:03:14.61,Default,,0,0,0,,[grunts, yelps]
+Dialogue: 0,0:03:14.70,0:03:15.53,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:03:16.45,0:03:17.49,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:03:17.58,0:03:20.08,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:03:21.00,0:03:23.50,Default,,0,0,0,,Was your plan to punch through the stone?
+Dialogue: 0,0:03:24.25,0:03:25.79,Default,,0,0,0,,I mean, uh…
+Dialogue: 0,0:03:26.67,0:03:27.84,Default,,0,0,0,,Could have worked.
+Dialogue: 0,0:03:28.42,0:03:29.46,Default,,0,0,0,,[hedgehog 2] Yay!
+Dialogue: 0,0:03:29.55,0:03:32.80,Default,,0,0,0,,-You did it! Hurrah!\N-Our scrolls are saved!
+Dialogue: 0,0:03:32.88,0:03:34.26,Default,,0,0,0,,-[soft music plays]\N-[chuckles]
+Dialogue: 0,0:03:34.34,0:03:35.38,Default,,0,0,0,,I'm Elder Huang.
+Dialogue: 0,0:03:36.14,0:03:40.27,Default,,0,0,0,,We monks are the keepers of these scrolls,\Nwhich hold all of China's history.
+Dialogue: 0,0:03:40.35,0:03:43.65,Default,,0,0,0,,We owe you a debt of gratitude\Nfor saving them.
+Dialogue: 0,0:03:43.73,0:03:46.90,Default,,0,0,0,,And us, Dragon Master.
+Dialogue: 0,0:03:47.61,0:03:48.65,Default,,0,0,0,,[scoffs]
+Dialogue: 0,0:03:48.73,0:03:50.40,Default,,0,0,0,,Ah, thanks, but you know,
+Dialogue: 0,0:03:50.49,0:03:53.58,Default,,0,0,0,,the Emperor sort of took away\Nmy Dragon Mastery.
+Dialogue: 0,0:03:53.66,0:03:57.08,Default,,0,0,0,,Your devotion and service to China\Nis well-documented.
+Dialogue: 0,0:03:57.16,0:03:58.95,Default,,0,0,0,,[soft music plays]
+Dialogue: 0,0:04:05.33,0:04:07.58,Default,,0,0,0,,And we will not soon forget.
+Dialogue: 0,0:04:07.67,0:04:09.38,Default,,0,0,0,,Emperors come and go,
+Dialogue: 0,0:04:09.46,0:04:13.38,Default,,0,0,0,,but you are our Dragon Master.
+Dialogue: 0,0:04:13.47,0:04:15.35,Default,,0,0,0,,[Elder Huang] You're a legend.
+Dialogue: 0,0:04:15.43,0:04:18.10,Default,,0,0,0,,Uh, did you hear that? "Legend."
+Dialogue: 0,0:04:18.18,0:04:20.81,Default,,0,0,0,,Yes. It's similar to the word "myth."
+Dialogue: 0,0:04:20.89,0:04:24.06,Default,,0,0,0,,And who's this? Your apprentice?
+Dialogue: 0,0:04:24.14,0:04:25.14,Default,,0,0,0,,[scoffs]
+Dialogue: 0,0:04:25.23,0:04:28.28,Default,,0,0,0,,Uh, sorry about that.\NShe's got a little bit of a throat thing.
+Dialogue: 0,0:04:28.36,0:04:32.57,Default,,0,0,0,,I'm actually her apprentice.\NHer page. I'm training to be a knight.
+Dialogue: 0,0:04:32.65,0:04:36.40,Default,,0,0,0,,[chuckling] My!\NThe Dragon Master, humble as ever.
+Dialogue: 0,0:04:37.16,0:04:38.50,Default,,0,0,0,,Did you see who did this?
+Dialogue: 0,0:04:38.57,0:04:41.24,Default,,0,0,0,,See them? We caught them red-handed.
+Dialogue: 0,0:04:43.41,0:04:45.04,Default,,0,0,0,,[Blade] Klaus and Veruca.
+Dialogue: 0,0:04:45.54,0:04:49.67,Default,,0,0,0,,[Elder Huang] Everything is taken care of.\NThe Imperial Guard is on their way.
+Dialogue: 0,0:04:52.30,0:04:56.43,Default,,0,0,0,,W-W-We just need a minute with them,\Nif that's cool with you, your Elderness.
+Dialogue: 0,0:04:56.51,0:04:58.05,Default,,0,0,0,,Well…
+Dialogue: 0,0:04:58.14,0:05:01.44,Default,,0,0,0,,Alright then, Dragon Master.
+Dialogue: 0,0:05:01.51,0:05:03.51,Default,,0,0,0,,-[atmospheric music plays]\N-[distant chatter]
+Dialogue: 0,0:05:13.23,0:05:14.36,Default,,0,0,0,,[Po gasps]
+Dialogue: 0,0:05:14.44,0:05:15.52,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:05:16.03,0:05:18.03,Default,,0,0,0,,[uplifting music plays]
+Dialogue: 0,0:05:24.70,0:05:26.20,Default,,0,0,0,,[whistles]
+Dialogue: 0,0:05:27.08,0:05:29.08,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:05:34.63,0:05:35.67,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:05:35.76,0:05:38.43,Default,,0,0,0,,[whistles] This is gonna be awesome.
+Dialogue: 0,0:05:39.01,0:05:41.05,Default,,0,0,0,,[lively music plays]
+Dialogue: 0,0:05:41.14,0:05:42.06,Default,,0,0,0,,[chittering]
+Dialogue: 0,0:05:45.77,0:05:47.77,Default,,0,0,0,,[uplifting music plays]
+Dialogue: 0,0:05:50.52,0:05:51.35,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:05:53.11,0:05:54.45,Default,,0,0,0,,Sweet!
+Dialogue: 0,0:05:56.32,0:05:57.20,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:05:57.70,0:05:59.49,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:06:01.66,0:06:03.33,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:08.83,0:06:11.79,Default,,0,0,0,,[yells]
+Dialogue: 0,0:06:12.71,0:06:15.09,Default,,0,0,0,,-[suspenseful music plays]\N-[grunts]
+Dialogue: 0,0:06:15.63,0:06:16.46,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:06:21.01,0:06:22.43,Default,,0,0,0,,[chuckles, groans]
+Dialogue: 0,0:06:24.68,0:06:26.77,Default,,0,0,0,,[chittering]
+Dialogue: 0,0:06:26.85,0:06:29.31,Default,,0,0,0,,[exclaims, yells]
+Dialogue: 0,0:06:29.39,0:06:30.73,Default,,0,0,0,,[uplifting music plays]
+Dialogue: 0,0:06:32.73,0:06:34.19,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:06:36.23,0:06:37.98,Default,,0,0,0,,[screams, grunts]
+Dialogue: 0,0:06:38.86,0:06:41.99,Default,,0,0,0,,-[Po groans] That's gonna leave a mark.\N-[Blade] Get off me!
+Dialogue: 0,0:06:42.07,0:06:45.32,Default,,0,0,0,,-Would you get off me? [groans] Get off!\N-[Po mumbles]
+Dialogue: 0,0:06:45.41,0:06:47.16,Default,,0,0,0,,-This way.\N-[Blade] Get off!
+Dialogue: 0,0:06:47.25,0:06:50.17,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:06:50.25,0:06:51.75,Default,,0,0,0,,[sighing, grunting]
+Dialogue: 0,0:06:51.83,0:06:54.50,Default,,0,0,0,,Head is… [groaning]
+Dialogue: 0,0:06:56.38,0:06:57.38,Default,,0,0,0,,This is it.
+Dialogue: 0,0:06:57.92,0:07:00.55,Default,,0,0,0,,-Finally, I have them.\N-[suspenseful music plays]
+Dialogue: 0,0:07:01.84,0:07:03.63,Default,,0,0,0,,Hey. They're in a cage.
+Dialogue: 0,0:07:03.72,0:07:05.68,Default,,0,0,0,,We finally caught her in the act.
+Dialogue: 0,0:07:06.51,0:07:08.05,Default,,0,0,0,,S-Sorry. "Her"?
+Dialogue: 0,0:07:08.64,0:07:09.47,Default,,0,0,0,,Zhen.
+Dialogue: 0,0:07:10.89,0:07:15.02,Default,,0,0,0,,Why'd you put a sheet on the crate?\NNow my eyes hurt from the light.
+Dialogue: 0,0:07:15.69,0:07:19.15,Default,,0,0,0,,[sighs] You've caught the wrong person.
+Dialogue: 0,0:07:19.24,0:07:22.79,Default,,0,0,0,,Nonsense! She's been\Na quill in our sides for years.
+Dialogue: 0,0:07:22.86,0:07:25.86,Default,,0,0,0,,Complaining, lying, setting off fireworks!
+Dialogue: 0,0:07:25.95,0:07:28.29,Default,,0,0,0,,But we finally caught her in the act.
+Dialogue: 0,0:07:28.37,0:07:31.71,Default,,0,0,0,,I'm sorry, you believe fireworks\Ncaused a crater that size?
+Dialogue: 0,0:07:31.79,0:07:35.54,Default,,0,0,0,,Well, c-clearly her sparklers\Nand poppers were a gateway to…
+Dialogue: 0,0:07:35.63,0:07:36.55,Default,,0,0,0,,that!
+Dialogue: 0,0:07:36.63,0:07:38.09,Default,,0,0,0,,I told you, it wasn't me!
+Dialogue: 0,0:07:38.17,0:07:39.96,Default,,0,0,0,,I didn't do any of those things.
+Dialogue: 0,0:07:40.05,0:07:42.85,Default,,0,0,0,,I don't even know\Nwhat a firewor-firework is!
+Dialogue: 0,0:07:42.93,0:07:45.68,Default,,0,0,0,,Fireworks? Is that how you say it?\NNever heard of 'em.
+Dialogue: 0,0:07:45.76,0:07:49.81,Default,,0,0,0,,[gasps] Aw, you poor, innocent,\Nlittle spiky monk-person!
+Dialogue: 0,0:07:49.89,0:07:51.64,Default,,0,0,0,,-[soft music plays]\N-We're leaving.
+Dialogue: 0,0:07:51.73,0:07:52.56,Default,,0,0,0,,[groans]
+Dialogue: 0,0:07:53.81,0:07:57.44,Default,,0,0,0,,You shouldn't let your apprentice\Ndisrespect you like that.
+Dialogue: 0,0:07:57.52,0:08:00.90,Default,,0,0,0,,-[snarls]\N-Oh, uh, she just drank some bad tea.
+Dialogue: 0,0:08:00.99,0:08:02.37,Default,,0,0,0,,Let me talk to her.
+Dialogue: 0,0:08:06.16,0:08:07.83,Default,,0,0,0,,Blade, wait.
+Dialogue: 0,0:08:07.91,0:08:09.54,Default,,0,0,0,,She's innocent.
+Dialogue: 0,0:08:09.62,0:08:12.79,Default,,0,0,0,,Of course she is, but these monks\Nclearly want to get rid of her,
+Dialogue: 0,0:08:12.87,0:08:15.25,Default,,0,0,0,,and no one even saw Klaus and Veruca!
+Dialogue: 0,0:08:15.33,0:08:16.54,Default,,0,0,0,,I saw them.
+Dialogue: 0,0:08:17.96,0:08:19.96,Default,,0,0,0,,[soft music plays]
+Dialogue: 0,0:08:20.55,0:08:23.14,Default,,0,0,0,,Two weasels? Big, glowing glove thing?
+Dialogue: 0,0:08:23.22,0:08:25.64,Default,,0,0,0,,What were they doing?\NDid you see where they went?
+Dialogue: 0,0:08:25.72,0:08:27.26,Default,,0,0,0,,[shushes]
+Dialogue: 0,0:08:28.60,0:08:30.73,Default,,0,0,0,,[quietly] Yes. I'll tell you everything.
+Dialogue: 0,0:08:30.81,0:08:33.44,Default,,0,0,0,,But first, you gotta bust me outta here.
+Dialogue: 0,0:08:33.52,0:08:36.56,Default,,0,0,0,,Like, with a series of appeals\Nto the high hedgehog court?
+Dialogue: 0,0:08:36.65,0:08:37.48,Default,,0,0,0,,Done.
+Dialogue: 0,0:08:38.48,0:08:39.31,Default,,0,0,0,,Whoa, whoa, whoa.
+Dialogue: 0,0:08:39.40,0:08:42.15,Default,,0,0,0,,Back the cart up! That's a crime!
+Dialogue: 0,0:08:42.24,0:08:43.70,Default,,0,0,0,,Not really. She's innocent.
+Dialogue: 0,0:08:43.78,0:08:44.95,Default,,0,0,0,,They don't know that!
+Dialogue: 0,0:08:45.03,0:08:48.12,Default,,0,0,0,,These monks are the only people\Nin China who still trust me,
+Dialogue: 0,0:08:48.20,0:08:50.33,Default,,0,0,0,,but not if we break\Ntheir prisoner out of jail!
+Dialogue: 0,0:08:50.41,0:08:53.41,Default,,0,0,0,,Being a knight means\Nmaking difficult choices.
+Dialogue: 0,0:08:53.50,0:08:58.42,Default,,0,0,0,,Leaving her in jail means Klaus and Veruca\Nwill destroy another city, and another.
+Dialogue: 0,0:08:58.50,0:09:02.38,Default,,0,0,0,,You must learn to choose\Nthe lesser of two evils.
+Dialogue: 0,0:09:02.46,0:09:04.13,Default,,0,0,0,,[Blade] So, choose.
+Dialogue: 0,0:09:06.01,0:09:06.84,Default,,0,0,0,,Hm…
+Dialogue: 0,0:09:06.93,0:09:09.10,Default,,0,0,0,,[soft music plays]
+Dialogue: 0,0:09:09.85,0:09:10.69,Default,,0,0,0,,Hm…
+Dialogue: 0,0:09:16.85,0:09:19.06,Default,,0,0,0,,[groans] Fine.
+Dialogue: 0,0:09:21.98,0:09:24.73,Default,,0,0,0,,We break you out,\Nyou help us find those weasels.
+Dialogue: 0,0:09:27.15,0:09:29.15,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:09:39.50,0:09:41.71,Default,,0,0,0,,[Po] Blade, wait up! Blade!
+Dialogue: 0,0:09:41.79,0:09:45.13,Default,,0,0,0,,{\i1}-♪ Sneakin', sneakin', sneakin' around ♪{\i0}\N-[crashing]
+Dialogue: 0,0:09:45.63,0:09:47.63,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:09:48.43,0:09:50.43,Default,,0,0,0,,-[grunting]\N-[crashing]
+Dialogue: 0,0:09:58.56,0:09:59.39,Default,,0,0,0,,[yelps]
+Dialogue: 0,0:10:01.52,0:10:04.77,Default,,0,0,0,,Vault to the cave,\Ntake out the guards, and free Zhen.
+Dialogue: 0,0:10:04.86,0:10:05.82,Default,,0,0,0,,I'm getting the cart.
+Dialogue: 0,0:10:05.90,0:10:08.57,Default,,0,0,0,,No way. I'm not fighting monks.
+Dialogue: 0,0:10:08.65,0:10:12.11,Default,,0,0,0,,I'm trying to earn my title back,\Nnot get on China's Most Wanted list.
+Dialogue: 0,0:10:12.20,0:10:13.20,Default,,0,0,0,,Then be clever.
+Dialogue: 0,0:10:13.28,0:10:15.53,Default,,0,0,0,,I don't care how you free her,\Njust free her.
+Dialogue: 0,0:10:15.62,0:10:17.41,Default,,0,0,0,,You said you wanted to be my page?
+Dialogue: 0,0:10:17.50,0:10:19.42,Default,,0,0,0,,Well, it's time to start acting like one.
+Dialogue: 0,0:10:22.21,0:10:23.46,Default,,0,0,0,,[groans]
+Dialogue: 0,0:10:24.42,0:10:26.09,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:10:27.30,0:10:30.18,Default,,0,0,0,,Alright, Po.\NYou can do this. Nice and quiet.
+Dialogue: 0,0:10:30.26,0:10:32.51,Default,,0,0,0,,No one will ever know it was you.
+Dialogue: 0,0:10:33.43,0:10:36.89,Default,,0,0,0,,[inhales] I am the giant pole thingy.
+Dialogue: 0,0:10:36.97,0:10:38.89,Default,,0,0,0,,I am the giant pole thing.
+Dialogue: 0,0:10:38.98,0:10:40.48,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:10:40.56,0:10:41.94,Default,,0,0,0,,-[clattering]\N-[grunts]
+Dialogue: 0,0:10:42.02,0:10:44.23,Default,,0,0,0,,[grunts] Ow, ow, ow!
+Dialogue: 0,0:10:45.44,0:10:48.03,Default,,0,0,0,,[grunting] Okay, maybe a running start.
+Dialogue: 0,0:10:49.03,0:10:49.86,Default,,0,0,0,,[panting]
+Dialogue: 0,0:10:49.95,0:10:51.74,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:10:51.82,0:10:52.91,Default,,0,0,0,,[yells]
+Dialogue: 0,0:10:52.99,0:10:55.20,Default,,0,0,0,,[panting, grunting]
+Dialogue: 0,0:10:56.08,0:10:58.83,Default,,0,0,0,,-[panting]\N-[creaking]
+Dialogue: 0,0:10:58.91,0:11:00.91,Default,,0,0,0,,[yelps, grunts]
+Dialogue: 0,0:11:01.54,0:11:03.88,Default,,0,0,0,,-[creaking]\N-[groaning]
+Dialogue: 0,0:11:03.96,0:11:06.05,Default,,0,0,0,,-[creaking]\N-[exclaiming] Whoa!
+Dialogue: 0,0:11:06.13,0:11:08.13,Default,,0,0,0,,No, no, no! [grunts]
+Dialogue: 0,0:11:08.88,0:11:11.51,Default,,0,0,0,,[exclaiming, groaning]
+Dialogue: 0,0:11:15.01,0:11:17.01,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:11:21.14,0:11:22.98,Default,,0,0,0,,Come on, Po. You got this.
+Dialogue: 0,0:11:25.06,0:11:27.81,Default,,0,0,0,,You are the giant pole thingy.
+Dialogue: 0,0:11:27.90,0:11:31.61,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:11:31.70,0:11:34.45,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:34.53,0:11:35.49,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:11:35.57,0:11:39.12,Default,,0,0,0,,-I'll never get used to this! [screams]\N-[uplifting music plays]
+Dialogue: 0,0:11:39.83,0:11:41.92,Default,,0,0,0,,[grunts, groans]
+Dialogue: 0,0:11:42.00,0:11:45.75,Default,,0,0,0,,This giant pole thingy is, uh,\Nkinda rough on the old nose.
+Dialogue: 0,0:11:46.42,0:11:47.25,Default,,0,0,0,,[groans]
+Dialogue: 0,0:11:47.75,0:11:50.63,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:11:51.38,0:11:53.67,Default,,0,0,0,,[grunting, panting]
+Dialogue: 0,0:11:57.56,0:11:59.40,Default,,0,0,0,,Okay. You got this.
+Dialogue: 0,0:11:59.47,0:12:00.97,Default,,0,0,0,,You can break someone out of jail
+Dialogue: 0,0:12:01.06,0:12:04.27,Default,,0,0,0,,and potentially break the hearts\Nof the only people who believe in you.
+Dialogue: 0,0:12:05.31,0:12:07.98,Default,,0,0,0,,[imitating Blade]\N"Remember, it's the lesser of two evils."
+Dialogue: 0,0:12:08.07,0:12:09.07,Default,,0,0,0,,[normal voice] I know.
+Dialogue: 0,0:12:09.15,0:12:11.07,Default,,0,0,0,,[imitating Blade] "For Queen and country!"
+Dialogue: 0,0:12:11.86,0:12:14.32,Default,,0,0,0,,-[sighs]\N-[soft music plays]
+Dialogue: 0,0:12:19.70,0:12:21.08,Default,,0,0,0,,-[suspenseful music plays]\N-Sh!
+Dialogue: 0,0:12:21.16,0:12:22.37,Default,,0,0,0,,[door squeaks]
+Dialogue: 0,0:12:24.25,0:12:25.08,Default,,0,0,0,,[door creaks]
+Dialogue: 0,0:12:25.83,0:12:27.21,Default,,0,0,0,,-[door creaks]\N-[exclaims]
+Dialogue: 0,0:12:31.67,0:12:33.21,Default,,0,0,0,,-[tense music plays]\N-[rattling]
+Dialogue: 0,0:12:33.30,0:12:34.80,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:12:40.76,0:12:42.30,Default,,0,0,0,,-[banging]\N-[rattling]
+Dialogue: 0,0:12:42.89,0:12:44.35,Default,,0,0,0,,-[laughs]\N-What?
+Dialogue: 0,0:12:47.81,0:12:48.98,Default,,0,0,0,,Oh, right, right.
+Dialogue: 0,0:12:49.06,0:12:50.44,Default,,0,0,0,,[sing-songy] Stealth mode.
+Dialogue: 0,0:12:50.52,0:12:52.02,Default,,0,0,0,,-[rattling]\N-[Po] Okay.
+Dialogue: 0,0:12:52.11,0:12:53.53,Default,,0,0,0,,[grunts] Just gonna…
+Dialogue: 0,0:12:54.32,0:12:56.49,Default,,0,0,0,,-[cracking]\N-[Po] Ease it in… [grunts]
+Dialogue: 0,0:12:56.57,0:12:58.41,Default,,0,0,0,,-I don't know what the…\N-[rattling]
+Dialogue: 0,0:12:58.99,0:13:00.78,Default,,0,0,0,,[Po] What to use this for.
+Dialogue: 0,0:13:01.49,0:13:02.62,Default,,0,0,0,,Hurry up!
+Dialogue: 0,0:13:02.70,0:13:05.58,Default,,0,0,0,,I'm not good at being bad, okay?\NI'm doing my best!
+Dialogue: 0,0:13:05.66,0:13:06.54,Default,,0,0,0,,[guard] You got me!
+Dialogue: 0,0:13:09.08,0:13:11.17,Default,,0,0,0,,Just pick up the cage\Nand we'll open it later.
+Dialogue: 0,0:13:11.25,0:13:12.71,Default,,0,0,0,,Fine.
+Dialogue: 0,0:13:13.51,0:13:16.60,Default,,0,0,0,,[grunting] Just gonna…
+Dialogue: 0,0:13:16.68,0:13:17.81,Default,,0,0,0,,This is pathetic.
+Dialogue: 0,0:13:17.89,0:13:19.18,Default,,0,0,0,,It's heavy!
+Dialogue: 0,0:13:19.26,0:13:20.26,Default,,0,0,0,,[Po grunts]
+Dialogue: 0,0:13:20.35,0:13:22.27,Default,,0,0,0,,-Is that…\N-Yeah.
+Dialogue: 0,0:13:22.85,0:13:24.19,Default,,0,0,0,,[grunts] Okay.
+Dialogue: 0,0:13:24.77,0:13:26.36,Default,,0,0,0,,[guard] Hold up!
+Dialogue: 0,0:13:26.44,0:13:27.53,Default,,0,0,0,,Hey, Dragon Master.
+Dialogue: 0,0:13:28.10,0:13:31.06,Default,,0,0,0,,Oh! Hey, guys. I was just, uh…
+Dialogue: 0,0:13:31.15,0:13:33.61,Default,,0,0,0,,The thing was, I, uh…
+Dialogue: 0,0:13:33.69,0:13:35.07,Default,,0,0,0,,Nice quills.
+Dialogue: 0,0:13:35.15,0:13:37.28,Default,,0,0,0,,You, uh… You freeing our prisoner there?
+Dialogue: 0,0:13:37.95,0:13:40.83,Default,,0,0,0,,Yeah, yeah, you, uh, you freeing him?\NWhat, whatcha doing there?
+Dialogue: 0,0:13:40.91,0:13:42.33,Default,,0,0,0,,Just knock them out and run!
+Dialogue: 0,0:13:42.91,0:13:46.04,Default,,0,0,0,,Oh! I'm actually here\Nto take this prisoner
+Dialogue: 0,0:13:46.12,0:13:47.87,Default,,0,0,0,,straight to the Imperial Guard myself.
+Dialogue: 0,0:13:47.96,0:13:50.13,Default,,0,0,0,,Oh. We weren't informed of this.
+Dialogue: 0,0:13:50.21,0:13:53.51,Default,,0,0,0,,Oh, uh, Elder Huang\Ndidn't wanna tell people.
+Dialogue: 0,0:13:53.59,0:13:55.26,Default,,0,0,0,,Wanted it to be a surprise.
+Dialogue: 0,0:13:55.34,0:13:56.42,Default,,0,0,0,,A surprise?
+Dialogue: 0,0:13:56.51,0:13:58.18,Default,,0,0,0,,Yeah. 'Cause it's her, uh…
+Dialogue: 0,0:13:58.68,0:13:59.51,Default,,0,0,0,,birthday.
+Dialogue: 0,0:13:59.59,0:14:01.34,Default,,0,0,0,,Oh! I love birthdays.
+Dialogue: 0,0:14:01.43,0:14:03.56,Default,,0,0,0,,Wow. You're really stepping in it.
+Dialogue: 0,0:14:03.64,0:14:05.64,Default,,0,0,0,,[intriguing music plays]
+Dialogue: 0,0:14:08.02,0:14:10.69,Default,,0,0,0,,-[sighs] Where is he?\N-[snorting]
+Dialogue: 0,0:14:11.69,0:14:13.48,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:14:13.57,0:14:16.11,Default,,0,0,0,,-[snorting]\N-[Blade] The Imperial Guards?
+Dialogue: 0,0:14:17.19,0:14:18.69,Default,,0,0,0,,[music intensifies]
+Dialogue: 0,0:14:18.78,0:14:21.20,Default,,0,0,0,,So, she asked for no cake.
+Dialogue: 0,0:14:21.28,0:14:23.12,Default,,0,0,0,,Huh. Cake is the best part.
+Dialogue: 0,0:14:23.20,0:14:26.70,Default,,0,0,0,,But the Emperor, he was all, like,\N"Come on, Elder, everyone loves cake."
+Dialogue: 0,0:14:26.79,0:14:28.25,Default,,0,0,0,,Yeah. Who doesn't like cake?
+Dialogue: 0,0:14:28.33,0:14:30.92,Default,,0,0,0,,So, he sent me ahead\Nto make sure she didn't eat cake.
+Dialogue: 0,0:14:31.00,0:14:33.04,Default,,0,0,0,,Sure, sure. Lotta carbs.
+Dialogue: 0,0:14:33.13,0:14:35.67,Default,,0,0,0,,-Yeah. Sugar, too.\N-Yeah. S-Sugars are carbs.
+Dialogue: 0,0:14:35.75,0:14:38.21,Default,,0,0,0,,-Is that right?\N-Yeah. A lot of people don't know that.
+Dialogue: 0,0:14:38.30,0:14:41.30,Default,,0,0,0,,So that when he sent the guards\Nwith the cake that he made,
+Dialogue: 0,0:14:41.39,0:14:42.56,Default,,0,0,0,,she'd still be hungry.
+Dialogue: 0,0:14:42.64,0:14:44.98,Default,,0,0,0,,What, uh, does that\Nhave to do with our prisoner?
+Dialogue: 0,0:14:45.56,0:14:47.60,Default,,0,0,0,,Yeah, Po. What?
+Dialogue: 0,0:14:50.69,0:14:53.65,Default,,0,0,0,,Wow! I gotta get me one of those.
+Dialogue: 0,0:14:53.73,0:14:56.02,Default,,0,0,0,,Uh, one of what?
+Dialogue: 0,0:14:56.90,0:14:59.03,Default,,0,0,0,,-[dramatic music plays]\N-Does he mean the wall?
+Dialogue: 0,0:14:59.11,0:15:00.11,Default,,0,0,0,,Dragon Master?
+Dialogue: 0,0:15:00.74,0:15:03.58,Default,,0,0,0,,-The Dragon Master left.\N-You thinking what I'm thinking?
+Dialogue: 0,0:15:03.66,0:15:06.16,Default,,0,0,0,,-You wanna get some cake?\N-Exactly.
+Dialogue: 0,0:15:06.24,0:15:08.58,Default,,0,0,0,,-[dramatic music plays]\N-[yelling]
+Dialogue: 0,0:15:10.96,0:15:13.13,Default,,0,0,0,,[groaning, yelling]
+Dialogue: 0,0:15:14.08,0:15:15.00,Default,,0,0,0,,[groans]
+Dialogue: 0,0:15:15.09,0:15:17.59,Default,,0,0,0,,[gasping, blowing]
+Dialogue: 0,0:15:17.67,0:15:18.50,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:15:18.59,0:15:20.43,Default,,0,0,0,,[Po gasps] Oh no! Imperial Guards!
+Dialogue: 0,0:15:20.51,0:15:22.89,Default,,0,0,0,,-[dramatic music plays]\N-[grunting]
+Dialogue: 0,0:15:23.59,0:15:26.38,Default,,0,0,0,,[grunts] Hey! Whoa! Ow!
+Dialogue: 0,0:15:26.47,0:15:28.43,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:28.52,0:15:30.11,Default,,0,0,0,,[wails]
+Dialogue: 0,0:15:30.18,0:15:33.06,Default,,0,0,0,,[grunting, groaning]
+Dialogue: 0,0:15:33.15,0:15:35.15,Default,,0,0,0,,-Ow. Ow…\N-[groans]
+Dialogue: 0,0:15:36.82,0:15:37.66,Default,,0,0,0,,Ow.
+Dialogue: 0,0:15:37.73,0:15:39.86,Default,,0,0,0,,Well, well, well. Look who it is.
+Dialogue: 0,0:15:39.94,0:15:44.19,Default,,0,0,0,,Seems like the former Dragon Master\Nhas a new job.
+Dialogue: 0,0:15:44.28,0:15:45.82,Default,,0,0,0,,He's a delivery boy.
+Dialogue: 0,0:15:45.91,0:15:48.16,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:15:48.24,0:15:51.91,Default,,0,0,0,,Thanks a lot, panda.\NYou've made our jobs a lot easier.
+Dialogue: 0,0:15:52.00,0:15:54.38,Default,,0,0,0,,[Imperial Guards laugh]
+Dialogue: 0,0:15:55.58,0:15:58.12,Default,,0,0,0,,[sighs] I'm sorry.\NI did the best that I could.
+Dialogue: 0,0:15:58.21,0:16:02.13,Default,,0,0,0,,The monks caught me and-- Blade, no!\NThose are the Emperor's men!
+Dialogue: 0,0:16:02.22,0:16:04.89,Default,,0,0,0,,[Blade grunts] Hand over the prisoner.
+Dialogue: 0,0:16:04.97,0:16:05.97,Default,,0,0,0,,[unsheathes sword]
+Dialogue: 0,0:16:08.89,0:16:12.02,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:16:14.52,0:16:16.11,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:16:16.19,0:16:18.57,Default,,0,0,0,,You think your little sword's\Ngoing to intimidate us?
+Dialogue: 0,0:16:18.65,0:16:22.32,Default,,0,0,0,,There's four of us and one of you.
+Dialogue: 0,0:16:22.40,0:16:24.82,Default,,0,0,0,,Stop us. I dare you.
+Dialogue: 0,0:16:24.91,0:16:26.16,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:16:28.41,0:16:29.83,Default,,0,0,0,,[cackles]
+Dialogue: 0,0:16:31.95,0:16:33.95,Default,,0,0,0,,-[yells]\N-[grunting]
+Dialogue: 0,0:16:37.79,0:16:39.88,Default,,0,0,0,,-[panting]\N-[yells]
+Dialogue: 0,0:16:40.84,0:16:42.34,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:51.31,0:16:52.85,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:16:53.35,0:16:54.60,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:55.56,0:16:56.60,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:56.69,0:16:57.69,Default,,0,0,0,,-[laughs]\N-[gasps]
+Dialogue: 0,0:16:57.77,0:16:58.98,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:00.23,0:17:02.61,Default,,0,0,0,,Hey! That's my friend!
+Dialogue: 0,0:17:02.69,0:17:05.19,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:17:05.86,0:17:08.95,Default,,0,0,0,,-[tense music plays]\N-Uh, I don't wanna hurt anyone.
+Dialogue: 0,0:17:09.53,0:17:10.78,Default,,0,0,0,,[laughs nervously]
+Dialogue: 0,0:17:10.87,0:17:13.00,Default,,0,0,0,,-[grunts]\N-Sorry. Sorry.
+Dialogue: 0,0:17:13.08,0:17:15.37,Default,,0,0,0,,-[grunts]\N-Sorry. Sorry.
+Dialogue: 0,0:17:15.96,0:17:17.42,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:17.50,0:17:19.25,Default,,0,0,0,,Sorry. Sorry.
+Dialogue: 0,0:17:19.33,0:17:21.71,Default,,0,0,0,,-[grunting]\N-Sorry. Sorry.
+Dialogue: 0,0:17:22.67,0:17:23.71,Default,,0,0,0,,-[clanging]\N-[groans]
+Dialogue: 0,0:17:23.80,0:17:25.01,Default,,0,0,0,,-[thudding]\N-[grunts]
+Dialogue: 0,0:17:25.59,0:17:27.59,Default,,0,0,0,,[triumphant music plays]
+Dialogue: 0,0:17:31.60,0:17:33.23,Default,,0,0,0,,You sure you wanna do this?
+Dialogue: 0,0:17:33.31,0:17:34.52,Default,,0,0,0,,[chuckles] Not really.
+Dialogue: 0,0:17:34.60,0:17:37.14,Default,,0,0,0,,I apologize\Nfor everything I'm about to do.
+Dialogue: 0,0:17:37.64,0:17:39.52,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:51.16,0:17:52.12,Default,,0,0,0,,[groans]
+Dialogue: 0,0:17:52.62,0:17:54.62,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:17:55.70,0:17:56.53,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:17:57.12,0:17:59.33,Default,,0,0,0,,-Lesser evil, right?\N-[soft music plays]
+Dialogue: 0,0:17:59.42,0:18:03.72,Default,,0,0,0,,Uh, hate to break up this lovefest,\Nbut I'm still in a cage over here.
+Dialogue: 0,0:18:04.51,0:18:06.64,Default,,0,0,0,,Get me out of here\Nbefore the soldiers wake up.
+Dialogue: 0,0:18:12.18,0:18:13.26,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:18:14.10,0:18:15.10,Default,,0,0,0,,[groans]
+Dialogue: 0,0:18:17.10,0:18:19.10,Default,,0,0,0,,[atmospheric music plays]
+Dialogue: 0,0:18:26.74,0:18:27.70,Default,,0,0,0,,[Zhen] Right here.
+Dialogue: 0,0:18:29.40,0:18:31.65,Default,,0,0,0,,We freed you. Now, tell us what you saw.
+Dialogue: 0,0:18:32.24,0:18:33.62,Default,,0,0,0,,Deal's a deal.
+Dialogue: 0,0:18:34.58,0:18:36.33,Default,,0,0,0,,I saw them steal a scroll.
+Dialogue: 0,0:18:36.41,0:18:37.62,Default,,0,0,0,,Which one?
+Dialogue: 0,0:18:37.70,0:18:39.62,Default,,0,0,0,,The Tianshang Weapons.
+Dialogue: 0,0:18:39.71,0:18:40.96,Default,,0,0,0,,Huh. [grunts]
+Dialogue: 0,0:18:42.25,0:18:44.42,Default,,0,0,0,,In a time before the Lotus,
+Dialogue: 0,0:18:44.50,0:18:45.96,Default,,0,0,0,,before history,
+Dialogue: 0,0:18:46.05,0:18:48.68,Default,,0,0,0,,the world was one great landmass.
+Dialogue: 0,0:18:48.76,0:18:49.80,Default,,0,0,0,,[Zhen] {\i1}Pangaea.{\i0}
+Dialogue: 0,0:18:50.30,0:18:51.47,Default,,0,0,0,,{\i1}Kind of a dopey name.{\i0}
+Dialogue: 0,0:18:51.55,0:18:55.43,Default,,0,0,0,,{\i1}Anyway, some of the people{\i0}\N{\i1}who lived there had a great power.{\i0}
+Dialogue: 0,0:18:55.93,0:18:57.85,Default,,0,0,0,,{\i1}They could control the elements.{\i0}
+Dialogue: 0,0:18:58.39,0:19:01.85,Default,,0,0,0,,{\i1}And for a long time, everything was cool.{\i0}
+Dialogue: 0,0:19:02.52,0:19:04.06,Default,,0,0,0,,{\i1}Until it wasn't.{\i0}
+Dialogue: 0,0:19:04.65,0:19:07.19,Default,,0,0,0,,{\i1}Because one day, a group of them decided--{\i0}
+Dialogue: 0,0:19:07.69,0:19:10.44,Default,,0,0,0,,{\i1}Well, I'm not totally sure{\i0}\N{\i1}what they decided.{\i0}
+Dialogue: 0,0:19:10.53,0:19:13.83,Default,,0,0,0,,{\i1}But they basically wanted to{\i0}\N{\i1}rule Pangaea with an iron fist,{\i0}
+Dialogue: 0,0:19:13.91,0:19:17.58,Default,,0,0,0,,{\i1}and destroy anyone in their way.{\i0}
+Dialogue: 0,0:19:18.66,0:19:23.50,Default,,0,0,0,,{\i1}But, a team of elemental warriors{\i0}\N{\i1}banded together to stop them.{\i0}
+Dialogue: 0,0:19:23.58,0:19:25.00,Default,,0,0,0,,{\i1}They used their own magic{\i0}
+Dialogue: 0,0:19:25.09,0:19:30.10,Default,,0,0,0,,{\i1}to create four weapons that{\i0}\N{\i1}could trap those evil guys inside forever.{\i0}
+Dialogue: 0,0:19:30.17,0:19:32.42,Default,,0,0,0,,-[whirring]\N-[dramatic music plays]
+Dialogue: 0,0:19:34.18,0:19:37.52,Default,,0,0,0,,[Zhen] {\i1}But when they did,{\i0}\N{\i1}the elements were thrown off balance,{\i0}
+Dialogue: 0,0:19:38.10,0:19:40.23,Default,,0,0,0,,{\i1}and the world split apart.{\i0}
+Dialogue: 0,0:19:41.19,0:19:44.03,Default,,0,0,0,,-[Blade] {\i1}What were these weapons?{\i0}\N-[Zhen] {\i1}One was a helmet.{\i0}
+Dialogue: 0,0:19:44.10,0:19:45.77,Default,,0,0,0,,{\i1}There was some sort of glove.{\i0}
+Dialogue: 0,0:19:45.86,0:19:48.07,Default,,0,0,0,,-[Blade] {\i1}It's a gauntlet.{\i0}\N-[Zhen] {\i1}Whatever.{\i0}
+Dialogue: 0,0:19:48.86,0:19:51.95,Default,,0,0,0,,{\i1}And, like, a fire whip, or something.{\i0}
+Dialogue: 0,0:19:52.03,0:19:54.16,Default,,0,0,0,,{\i1}And one other. I don't remember.{\i0}
+Dialogue: 0,0:19:55.66,0:19:57.12,Default,,0,0,0,,I'm not the expert here.
+Dialogue: 0,0:19:57.20,0:19:59.20,Default,,0,0,0,,That's quite literally what you are.
+Dialogue: 0,0:19:59.29,0:20:01.50,Default,,0,0,0,,But anyway, there's four of them.
+Dialogue: 0,0:20:01.58,0:20:03.58,Default,,0,0,0,,[atmospheric music plays]
+Dialogue: 0,0:20:05.54,0:20:09.00,Default,,0,0,0,,[Zhen] {\i1}They were scattered,{\i0}\N{\i1}so no one could have this power again.{\i0}
+Dialogue: 0,0:20:11.67,0:20:13.42,Default,,0,0,0,,{\i1}Then lost to time.{\i0}
+Dialogue: 0,0:20:15.76,0:20:18.43,Default,,0,0,0,,Separately, they are all dangerous.
+Dialogue: 0,0:20:18.51,0:20:20.51,Default,,0,0,0,,Together? Oh, boy!
+Dialogue: 0,0:20:21.81,0:20:24.31,Default,,0,0,0,,Klaus and Veruca must be after all four.
+Dialogue: 0,0:20:24.39,0:20:27.10,Default,,0,0,0,,Wait, wait.\NDid you say one of them was a whip?
+Dialogue: 0,0:20:27.19,0:20:30.49,Default,,0,0,0,,A whip of flame, a whip of flame…\NThat sounds so familiar!
+Dialogue: 0,0:20:30.57,0:20:34.20,Default,,0,0,0,,She's escaped!\NThe Dragon Master and Zhen are in cahoots!
+Dialogue: 0,0:20:34.28,0:20:36.20,Default,,0,0,0,,-We have to move.\N-They'll see us!
+Dialogue: 0,0:20:36.28,0:20:37.87,Default,,0,0,0,,Wait. Where's Zhen?
+Dialogue: 0,0:20:38.37,0:20:40.37,Default,,0,0,0,,[fireworks whizz]
+Dialogue: 0,0:20:41.62,0:20:42.58,Default,,0,0,0,,[Zhen] Woohoo!
+Dialogue: 0,0:20:43.16,0:20:44.70,Default,,0,0,0,,This'll keep them occupied!
+Dialogue: 0,0:20:44.79,0:20:48.13,Default,,0,0,0,,[gasps] So,\Nyou did do all those other things?
+Dialogue: 0,0:20:48.21,0:20:50.09,Default,,0,0,0,,You do know what fireworks are.
+Dialogue: 0,0:20:50.17,0:20:53.88,Default,,0,0,0,,Oh, and it feels so right, baby! [laughs]
+Dialogue: 0,0:20:53.97,0:20:55.10,Default,,0,0,0,,[fireworks whizz]
+Dialogue: 0,0:20:55.59,0:20:58.05,Default,,0,0,0,,[atmospheric music plays]
+Dialogue: 0,0:20:58.64,0:21:00.98,Default,,0,0,0,,Po, we need to leave. Now.
+Dialogue: 0,0:21:01.47,0:21:03.56,Default,,0,0,0,,[emotional music plays]
+Dialogue: 0,0:21:05.52,0:21:07.15,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:21:09.77,0:21:13.02,Default,,0,0,0,,Dragon Master, how could you?
+Dialogue: 0,0:21:15.36,0:21:16.19,Default,,0,0,0,,Po.
+Dialogue: 0,0:21:17.20,0:21:18.41,Default,,0,0,0,,Yeah, I'm coming.
+Dialogue: 0,0:21:25.00,0:21:29.21,Default,,0,0,0,,Four weapons. Four!\NI thought I had a chance.
+Dialogue: 0,0:21:29.29,0:21:32.67,Default,,0,0,0,,But now we've lost the trail,\Nand they're just getting started.
+Dialogue: 0,0:21:32.75,0:21:36.13,Default,,0,0,0,,If we follow the thumb,\Nwe'll always be one step behind them.
+Dialogue: 0,0:21:36.80,0:21:38.30,Default,,0,0,0,,We'll always be too late.
+Dialogue: 0,0:21:38.80,0:21:41.43,Default,,0,0,0,,[gasps] Unless we know\Nwhere they're heading!
+Dialogue: 0,0:21:42.06,0:21:45.86,Default,,0,0,0,,Hm, the Whip of Endless Flame…
+Dialogue: 0,0:21:45.93,0:21:47.77,Default,,0,0,0,,[gasps, exclaims]
+Dialogue: 0,0:21:48.35,0:21:50.23,Default,,0,0,0,,The whip… Aha, aha!
+Dialogue: 0,0:21:50.31,0:21:54.19,Default,,0,0,0,,Look at this. Huh?
+Dialogue: 0,0:21:55.61,0:21:57.65,Default,,0,0,0,,Fictional drawings for children.
+Dialogue: 0,0:21:57.74,0:22:01.70,Default,,0,0,0,,We prefer the term graphic novel,\Nand it's based on fact.
+Dialogue: 0,0:22:01.78,0:22:04.78,Default,,0,0,0,,Okay, Whip of Endless Flame.
+Dialogue: 0,0:22:04.87,0:22:07.29,Default,,0,0,0,,Uh… Here! Here, here, here.
+Dialogue: 0,0:22:07.37,0:22:10.79,Default,,0,0,0,,[Po] The Whip of Endless Flame,\Nlike Zhen was talking about!
+Dialogue: 0,0:22:10.88,0:22:15.80,Default,,0,0,0,,Too powerful for any one man to use,\Nso it must be hidden from the world.
+Dialogue: 0,0:22:15.88,0:22:17.38,Default,,0,0,0,,[intriguing music plays]
+Dialogue: 0,0:22:17.47,0:22:18.55,Default,,0,0,0,,"Master Long-Tooth,
+Dialogue: 0,0:22:18.63,0:22:22.63,Default,,0,0,0,,now that I have the Whip of Endless Flame,\NI know exactly where to hide it."
+Dialogue: 0,0:22:22.72,0:22:24.10,Default,,0,0,0,,Told you this wasn't junk!
+Dialogue: 0,0:22:25.39,0:22:28.48,Default,,0,0,0,,Our answer lies on the very next page!
+Dialogue: 0,0:22:28.56,0:22:30.94,Default,,0,0,0,,[suspenseful music plays]
+Dialogue: 0,0:22:31.02,0:22:33.11,Default,,0,0,0,,-[sighs]\N-"To be continued."
+Dialogue: 0,0:22:34.19,0:22:38.07,Default,,0,0,0,,To be continued? To be continued?!
+Dialogue: 0,0:22:38.65,0:22:39.78,Default,,0,0,0,,I hate when it says--
+Dialogue: 0,0:22:43.37,0:22:46.79,Default,,0,0,0,,[rhythmic music plays]
